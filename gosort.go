@@ -1,5 +1,5 @@
 // Biloliddin Gulomov 251ADB096
-// Resources used: Claude (claude.ai) - conversation link: TODO, Tour of Go
+// Resources used: Claude (claude.ai) - conversation link: https://claude.ai/share/5817b0af-716a-4e22-83cb-810d87c98419, Tour of Go
 package main
 
 import (
